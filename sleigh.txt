@@ -1,1 +1,3 @@
 seatbelts: 9
+bells: yes
+# TODO: brakes
